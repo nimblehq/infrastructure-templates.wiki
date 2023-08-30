@@ -1,5 +1,5 @@
 ## Table of Contents
 
-[[Home]]
-[[Getting-Started]]
-[[Contributing]]
+- [[Home]]
+- [[Getting-Started]]
+- [[Contributing|Contributing-guidelines]]
